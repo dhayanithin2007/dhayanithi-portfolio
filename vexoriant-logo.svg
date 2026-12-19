@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200">
+<defs>
+ <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#16f2dc"/><stop offset=".48" stop-color="#168cff"/><stop offset="1" stop-color="#6755ff"/></linearGradient>
+ <linearGradient id="s" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fff"/><stop offset="1" stop-color="#dbeaff"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="1200" fill="#030714"/>
+<g filter="url(#glow)">
+ <path d="M250 220 L410 220 L610 570 L790 245 L950 245 L610 880 Z" fill="url(#g)"/>
+ <path d="M710 590 C860 420 1010 365 1070 420 C1130 475 1010 585 840 650 C620 735 310 805 210 735 C145 690 205 610 335 535 C190 660 225 715 370 700 C560 680 800 590 930 490 C1010 425 970 390 900 405 C835 420 765 500 710 590Z" fill="none" stroke="url(#g)" stroke-width="18" stroke-linecap="round"/>
+ <path d="M885 170 L900 110 L915 170 L975 185 L915 200 L900 260 L885 200 L825 185Z" fill="#16f2dc"/>
+</g>
+<text x="600" y="1010" text-anchor="middle" font-family="Arial,sans-serif" font-size="118" font-weight="800" letter-spacing="9" fill="url(#s)">VEXORIANT</text>
+<text x="600" y="1080" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" letter-spacing="9" fill="#f4f7ff">Beyond Imagination. Into Innovation.</text>
+<text x="600" y="1150" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" letter-spacing="13" fill="#16e7e5">GAMING  •  APPS  •  TECH</text>
+</svg>
