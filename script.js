@@ -66,4 +66,23 @@
     };
     resize(); window.addEventListener("resize", resize); draw();
   }
+
+  // Rotating role text adds a subtle animated introduction.
+  const role = document.getElementById("roleText");
+  const roles = ["Electrical & Electronics Engineering Student","Web Developer & Creative Builder","Exploring AI, Embedded Systems & IoT","Interested in Smart Energy Solutions"];
+  if (role && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    let roleIndex = 0;
+    setInterval(() => {
+      role.style.opacity = "0";
+      role.style.transform = "translateY(5px)";
+      setTimeout(() => {
+        roleIndex = (roleIndex + 1) % roles.length;
+        role.textContent = roles[roleIndex];
+        role.style.transition = "opacity .35s ease, transform .35s ease";
+        role.style.opacity = "1";
+        role.style.transform = "translateY(0)";
+      }, 260);
+    }, 3200);
+  }
+
 })();
