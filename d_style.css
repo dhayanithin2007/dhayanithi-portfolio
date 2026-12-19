@@ -283,3 +283,39 @@ body{
 .product-link span{font-size:16px}
 @media(max-width:720px){.products-heading{align-items:flex-start;flex-direction:column}.product-showcase{grid-template-columns:1fr;gap:20px}.product-visual{min-height:235px}.product-info h4{font-size:34px}}
 @media(prefers-reduced-motion:reduce){.jelly-character,.jelly-spark,.product-visual:before,.product-visual:after{animation:none!important}.product-showcase,.product-link{transition:none}}
+
+
+/* Portfolio V2 — interactive project filters and live GitHub dashboard */
+.project-toolbar{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 22px}
+.filter-chip{display:inline-flex;align-items:center;gap:9px;padding:10px 14px;border:1px solid rgba(148,190,218,.2);border-radius:30px;background:rgba(16,31,51,.72);color:#b9cddd;font:10px var(--mono);letter-spacing:.3px;cursor:pointer;transition:all .2s}
+.filter-chip span{color:var(--aqua);font-size:9px}
+.filter-chip:hover,.filter-chip.active{border-color:rgba(112,240,208,.65);background:rgba(112,240,208,.1);color:#eafffb;box-shadow:0 0 20px rgba(112,240,208,.08)}
+.project-card.is-filtered-out{display:none}
+.github-dashboard{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.github-profile-card,.github-stats,.github-repo-panel{border:1px solid rgba(112,240,208,.2);border-radius:16px;background:linear-gradient(145deg,rgba(20,38,61,.92),rgba(11,25,43,.96));box-shadow:0 15px 40px rgba(0,0,0,.14)}
+.github-profile-card{display:flex;align-items:center;gap:22px;padding:26px}
+.github-avatar{width:76px;height:76px;flex:0 0 76px;display:grid;place-items:center;border:1px solid rgba(112,240,208,.45);border-radius:22px;background:linear-gradient(145deg,rgba(112,240,208,.18),rgba(56,189,248,.12));color:#efffff;font-size:37px;font-weight:800;box-shadow:0 0 35px rgba(56,189,248,.13)}
+.github-avatar span{color:var(--aqua)}
+.github-eyebrow{font:9px var(--mono);letter-spacing:2px;color:var(--aqua)}
+.github-profile-copy h3{font-size:21px;margin:5px 0}
+.github-profile-copy p{font-size:11px;line-height:1.7;color:var(--muted);margin:0 0 10px}
+.github-profile-copy a{font:10px var(--mono);color:var(--aqua)}
+.github-stats{display:grid;grid-template-columns:repeat(3,1fr);align-items:center;padding:18px}
+.github-stats article{text-align:center;padding:12px 6px}
+.github-stats article+article{border-left:1px solid var(--line)}
+.github-stat-number{display:block;color:var(--aqua);font-size:clamp(24px,3vw,34px);font-weight:800;letter-spacing:-1px}
+.github-stats article>span:last-child{display:block;margin-top:5px;color:var(--muted);font:8px var(--mono);letter-spacing:.7px}
+.github-repo-panel{grid-column:1/-1;padding:23px}
+.repo-panel-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}
+.repo-panel-heading h3{font-size:15px;margin:0}
+.repo-panel-heading>span{font:9px var(--mono);color:var(--aqua)}
+.github-repo-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.repo-card{min-width:0;padding:15px;border:1px solid rgba(148,190,218,.14);border-radius:10px;background:rgba(5,17,31,.38);transition:border-color .2s,transform .2s}
+.repo-card:hover{transform:translateY(-3px);border-color:rgba(112,240,208,.45)}
+.repo-card a{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#e5f5ff;font-size:12px;font-weight:700}
+.repo-card p{font-size:10px;line-height:1.6;color:var(--muted);margin:7px 0 10px;min-height:32px}
+.repo-card small{font:9px var(--mono);color:var(--aqua)}
+.repo-loading,.repo-error{grid-column:1/-1;padding:18px;color:var(--muted);font-size:12px;text-align:center;border:1px dashed var(--line);border-radius:9px}
+.footer-github{font:9px var(--mono);letter-spacing:1px;color:var(--aqua)}
+@media(max-width:760px){.github-dashboard{grid-template-columns:1fr}.github-profile-card{padding:20px}.github-stats{min-height:110px}.github-repo-list{grid-template-columns:1fr}.github-repo-panel{grid-column:auto}.repo-panel-heading{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){.filter-chip,.repo-card{transition:none}}
