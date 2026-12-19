@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="description" content="Dhayanithi N — Electrical and Electronics Engineering student at Paavai Engineering College, exploring web development, AI, embedded systems, IoT and smart energy.">
+  <meta property="og:title" content="Dhayanithi N | EEE Student & Developer">
+  <meta property="og:description" content="Engineering ideas into practical digital and electrical solutions.">
+  <meta property="og:type" content="website">
+  <title>Dhayanithi N | EEE Student & Developer</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="d_style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Dhayanithi home"><span class="brand-mark">D<span>.</span></span><span>DHAYANITHI<span class="brand-sub">EEE / DEVELOPER</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#achievements">Achievements</a>
+      <a class="nav-contact" href="#contact">Let's connect <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> OPEN TO LEARNING & COLLABORATION</div>
+        <p class="hero-kicker">HELLO, I'M</p>
+        <h1>Dhayanithi<span class="accent"> N.</span></h1>
+        <div class="hero-role"><span id="roleText">Electrical & Electronics Engineering Student</span><span class="cursor">▍</span></div>
+        <p class="hero-description">I enjoy bringing together <strong>electrical engineering</strong> and <strong>technology</strong> — from smart energy ideas and embedded systems to clean, useful web experiences.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↘</span></a>
+          <a class="button button-ghost" href="https://linkedin.com/in/dhayanithi-natarajan-83123533b" target="_blank" rel="noreferrer">Connect on LinkedIn <span>↗</span></a>
+        </div>
+        <div class="hero-meta"><span><i></i> Paavai Engineering College</span><span>Salem, Tamil Nadu, India</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Engineering and technology illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+        <div class="core-card">
+          <div class="core-top"><span>ENGINEER / BUILDER</span><span class="core-live">● ACTIVE</span></div>
+          <div class="core-symbol"><span>ϟ</span></div>
+          <div class="core-name">IDEAS → IMPACT</div>
+          <div class="core-tags"><span>EEE</span><span>AI</span><span>WEB</span><span>IoT</span></div>
+        </div>
+        <span class="float-chip chip-one">⚡ Smart Energy</span><span class="float-chip chip-two">⌘ Web Dev</span><span class="float-chip chip-three">◈ Embedded + IoT</span>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section-wrap section-block" id="about">
+      <div class="section-heading"><p class="section-index">01 / ABOUT</p><h2>Curious by nature.<br><span class="muted-heading">Driven to build.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="lead">I'm an Electrical and Electronics Engineering student who loves exploring how technology can solve real-world problems.</p>
+          <p>Alongside my core EEE studies, I enjoy creating websites and learning software development. My interests include renewable energy, power systems, AI-assisted monitoring, embedded systems and the Internet of Things.</p>
+          <p>I believe the best way to learn is to build, test, improve and share. I'm working towards becoming an engineer who can connect hardware, software and intelligent systems.</p>
+          <div class="about-links"><a href="https://github.com/dhayanithin2007" target="_blank" rel="noreferrer">GitHub profile ↗</a><a href="https://linkedin.com/in/dhayanithi-natarajan-83123533b" target="_blank" rel="noreferrer">LinkedIn ↗</a></div>
+        </div>
+        <div class="stats-grid">
+          <article class="stat-card"><span class="stat-value">8.91</span><span class="stat-label">CURRENT CGPA</span><span class="stat-note">Academic performance</span></article>
+          <article class="stat-card"><span class="stat-value">III</span><span class="stat-label">YEAR</span><span class="stat-note">EEE · Semester V</span></article>
+          <article class="stat-card"><span class="stat-value">EEE</span><span class="stat-label">CORE DOMAIN</span><span class="stat-note">Electrical & Electronics</span></article>
+          <article class="stat-card"><span class="stat-value">∞</span><span class="stat-label">LEARNING MODE</span><span class="stat-note">Always experimenting</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block" id="skills">
+      <div class="section-heading"><p class="section-index">02 / TOOLKIT</p><h2>Skills & <span class="muted-heading">interests.</span></h2><p class="section-intro">A growing toolkit across engineering, programming and digital creation.</p></div>
+      <div class="skill-groups">
+        <article class="skill-panel"><div class="panel-icon">⌘</div><h3>Programming & Web</h3><p>Building interfaces and learning software fundamentals.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>Java</span><span>C / C++</span></div></article>
+        <article class="skill-panel"><div class="panel-icon">ϟ</div><h3>Electrical Engineering</h3><p>Core concepts and practical electrical applications.</p><div class="tag-list"><span>Power Systems</span><span>Electrical Machines</span><span>Renewable Energy</span><span>Power Electronics</span><span>MATLAB</span></div></article>
+        <article class="skill-panel"><div class="panel-icon">◈</div><h3>Embedded & Intelligent Systems</h3><p>Exploring connected devices and intelligent monitoring.</p><div class="tag-list"><span>Embedded Systems</span><span>IoT</span><span>Microcontrollers</span><span>AI / ML Concepts</span><span>Sensor Systems</span></div></article>
+        <article class="skill-panel"><div class="panel-icon">✳</div><h3>Tools & Workflow</h3><p>Tools used for learning, development and prototyping.</p><div class="tag-list"><span>VS Code</span><span>Git</span><span>GitHub</span><span>MATLAB</span><span>3D Printing</span></div></article>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block" id="projects">
+      <div class="section-heading"><p class="section-index">03 / SELECTED WORK</p><h2>Projects with a <span class="muted-heading">purpose.</span></h2><p class="section-intro">A mix of completed work, ongoing development and engineering concepts.</p></div>
+      <div class="project-grid">
+        <article class="project-card project-featured"><div class="project-topline"><span class="project-category">ENERGY HARVESTING</span><span class="project-status status-done">COMPLETED</span></div><div class="project-art art-energy"><span class="art-symbol">ϟ</span><span class="art-caption">KINETIC → ELECTRICAL</span></div><h3>Footstep Energy Generator</h3><p>A project exploring the conversion of footsteps into usable electrical energy through an energy-harvesting setup.</p><div class="project-tags"><span>EEE</span><span>Energy</span><span>Prototype</span></div></article>
+        <article class="project-card"><div class="project-topline"><span class="project-category">AI + POWER SYSTEMS</span><span class="project-status status-progress">IN PROGRESS</span></div><div class="project-art art-transformer"><span class="art-symbol">⌁</span><span class="art-caption">MONITOR · ANALYSE · PREDICT</span></div><h3>Transformer Overload Prediction</h3><p>An ongoing project focused on monitoring transformer operating conditions and exploring overload prediction.</p><div class="project-tags"><span>Python</span><span>Electrical Data</span><span>Prediction</span></div></article>
+        <article class="project-card"><div class="project-topline"><span class="project-category">RENEWABLE ENERGY + IoT</span><span class="project-status status-concept">PROJECT CONCEPT</span></div><div class="project-art art-robot"><span class="art-symbol">◉</span><span class="art-caption">SOLAR-POWERED AUTOMATION</span></div><h3>Intelligent Solar Grass-Cutting Robot</h3><p>A solar-powered grass-cutting concept with battery storage, ultrasonic obstacle detection, BLDC trimming, stepper motor, GPS and IoT monitoring.</p><div class="project-tags"><span>Solar</span><span>IoT</span><span>BLDC</span><span>GPS</span></div></article>
+        <article class="project-card"><div class="project-topline"><span class="project-category">INDUSTRIAL MONITORING</span><span class="project-status status-concept">SIH SELECTED PROBLEM</span></div><div class="project-art art-conveyor"><span class="art-symbol">▤</span><span class="art-caption">PREDICTIVE MAINTENANCE</span></div><h3>Conveyor Belt Joint Damage Prediction</h3><p>SIH26008 — intelligent monitoring and prediction of conveyor belt joint rupture and damage.</p><div class="project-tags"><span>SIH</span><span>Monitoring</span><span>Prediction</span></div></article>
+        <article class="project-card"><div class="project-topline"><span class="project-category">WEB DEVELOPMENT</span><span class="project-status status-done">COMPLETED</span></div><div class="project-art art-web"><span class="art-symbol">&lt;/&gt;</span><span class="art-caption">DESIGN · BUILD · IMPROVE</span></div><h3>Personal Portfolio Website</h3><p>A responsive personal website to present my academic background, engineering interests, skills and work.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+        <article class="project-card"><div class="project-topline"><span class="project-category">BATTERY TECHNOLOGY</span><span class="project-status status-concept">RESEARCH CONCEPT</span></div><div class="project-art art-battery"><span class="art-symbol">▰</span><span class="art-caption">BATTERY INTELLIGENCE</span></div><h3>Smart Battery Pack & BMS Research</h3><p>A theory and proof-of-concept exploration of battery monitoring, state estimation, health and remaining useful life.</p><div class="project-tags"><span>EV</span><span>BMS</span><span>Battery Analytics</span></div></article>
+      </div>
+      <p class="project-disclaimer">Project labels reflect their current stage. Detailed source code, results and demonstrations will be linked here as each project is published.</p>
+    </section>
+
+    <section class="section-wrap section-block" id="experience">
+      <div class="section-heading"><p class="section-index">04 / EXPERIENCE</p><h2>Learning beyond the <span class="muted-heading">classroom.</span></h2></div>
+      <div class="timeline">
+        <article class="timeline-item"><div class="timeline-marker"></div><div class="timeline-content"><span class="timeline-type">INTERNSHIP</span><h3>Basic Front-end Developer Intern</h3><p class="timeline-org">QSKILLS</p><p>Gained introductory experience with front-end development and building web interfaces.</p></div></article>
+        <article class="timeline-item"><div class="timeline-marker"></div><div class="timeline-content"><span class="timeline-type">INDUSTRIAL INTERNSHIP</span><h3>Machine Operating Trainee</h3><p class="timeline-org">Perfetti Van Melle</p><p>Observed industrial machine operations and gained exposure to a manufacturing environment.</p></div></article>
+        <article class="timeline-item"><div class="timeline-marker"></div><div class="timeline-content"><span class="timeline-type">WORKSHOP</span><h3>AI-based Gesture Recognition in Embedded Systems</h3><p class="timeline-org">Indian Info Tech</p><p>Workshop exposure to gesture recognition concepts and embedded-system applications.</p></div></article>
+        <article class="timeline-item"><div class="timeline-marker"></div><div class="timeline-content"><span class="timeline-type">WORKSHOP</span><h3>Road Sign Detection Using AI</h3><p class="timeline-org">Indian Info Tech</p><p>Explored the use of AI and computer vision for road sign detection.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block" id="achievements">
+      <div class="section-heading"><p class="section-index">05 / RECOGNITION</p><h2>Milestones & <span class="muted-heading">certifications.</span></h2></div>
+      <div class="recognition-grid">
+        <article class="recognition-card highlight-card"><span class="recognition-icon">✦</span><span class="recognition-label">PAPER PRESENTATION · FIRST PRIZE</span><h3>Renewable Energy in Grid-Forming Inverters</h3><p>Recognised at NSN College for a technical paper presentation.</p></article>
+        <article class="recognition-card"><span class="recognition-icon">✧</span><span class="recognition-label">PAPER PRESENTATION</span><h3>AI-Based Dynamic Charging for Electric Vehicles</h3><p>Technical presentation topic exploring AI applications in EV charging.</p></article>
+      </div>
+      <div class="certification-list">
+        <div class="cert-row"><span>01</span><strong>MATLAB Onramp</strong><small>MathWorks</small></div>
+        <div class="cert-row"><span>02</span><strong>Industrial ARM 3D Printing</strong><small>Technical training</small></div>
+        <div class="cert-row"><span>03</span><strong>English Communication</strong><small>Communication skills</small></div>
+        <div class="cert-row"><span>04</span><strong>Java Full Stack Developer</strong><small>Virtual internship</small></div>
+        <div class="cert-row"><span>05</span><strong>Microchip Embedded Systems</strong><small>Virtual internship</small></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section-wrap contact-inner">
+        <p class="section-index">06 / CONTACT</p>
+        <h2>Have an idea?<br><span class="muted-heading">Let's build it.</span></h2>
+        <p>I'm interested in connecting with fellow students, developers and engineering enthusiasts to learn, collaborate and create useful things.</p>
+        <div class="contact-actions"><a class="button button-primary" href="https://linkedin.com/in/dhayanithi-natarajan-83123533b" target="_blank" rel="noreferrer">Connect on LinkedIn ↗</a><a class="button button-ghost" href="https://github.com/dhayanithin2007" target="_blank" rel="noreferrer">Explore my GitHub ↗</a></div>
+        <div class="contact-handle">GITHUB.COM/DHAYANITHIN2007</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="footer-brand" href="#home">D<span>.</span></a><p>Designed & built by Dhayanithi N.</p><p>© <span id="currentYear"></span> · Made with curiosity and code.</p><a href="#home" class="back-top">BACK TO TOP ↑</a></footer>
+</body>
+</html>
