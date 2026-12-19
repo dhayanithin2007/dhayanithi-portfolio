@@ -67,6 +67,56 @@
     resize(); window.addEventListener("resize", resize); draw();
   }
 
+  // Filter project cards without changing their content or status labels.
+  const filterButtons = document.querySelectorAll(".filter-chip");
+  const projectCards = document.querySelectorAll(".project-card[data-project-status]");
+  filterButtons.forEach(button => button.addEventListener("click", () => {
+    const filter = button.dataset.filter;
+    filterButtons.forEach(item => {
+      const active = item === button;
+      item.classList.toggle("active", active);
+      item.setAttribute("aria-pressed", String(active));
+    });
+    projectCards.forEach(card => {
+      card.classList.toggle("is-filtered-out", filter !== "all" && card.dataset.projectStatus !== filter);
+    });
+  }));
+
+  // Load public profile information directly from GitHub's public API.
+  const repoList = document.getElementById("githubReposList");
+  const githubStatus = document.getElementById("githubStatus");
+  const setText = (id, value) => {
+    const node = document.getElementById(id);
+    if (node) node.textContent = value;
+  };
+  const loadGithubProfile = async () => {
+    if (!repoList) return;
+    try {
+      const [profileResponse, reposResponse] = await Promise.all([
+        fetch("https://api.github.com/users/dhayanithin2007"),
+        fetch("https://api.github.com/users/dhayanithin2007/repos?sort=updated&per_page=6")
+      ]);
+      if (!profileResponse.ok || !reposResponse.ok) throw new Error("GitHub API unavailable");
+      const profile = await profileResponse.json();
+      const repos = await reposResponse.json();
+      setText("githubRepos", profile.public_repos ?? "—");
+      setText("githubFollowers", profile.followers ?? "—");
+      setText("githubFollowing", profile.following ?? "—");
+      const safe = value => String(value ?? "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
+      repoList.innerHTML = repos.length ? repos.map(repo => `
+        <article class="repo-card">
+          <a href="${safe(repo.html_url)}" target="_blank" rel="noreferrer">${safe(repo.name)}</a>
+          <p>${safe(repo.description || "A public project from my GitHub workspace.")}</p>
+          <small>★ ${repo.stargazers_count} &nbsp; · &nbsp; ${safe(repo.language || "Project")}</small>
+        </article>`).join("") : '<div class="repo-loading">No public repositories to display yet.</div>';
+      if (githubStatus) githubStatus.textContent = "Updated live from GitHub";
+    } catch (error) {
+      repoList.innerHTML = '<div class="repo-error">Live GitHub details could not be loaded right now. Visit my profile to see the latest work.</div>';
+      if (githubStatus) githubStatus.textContent = "Live data temporarily unavailable";
+    }
+  };
+  loadGithubProfile();
+
   // Rotating role text adds a subtle animated introduction.
   const role = document.getElementById("roleText");
   const roles = ["Electrical & Electronics Engineering Student","Web Developer & Creative Builder","Exploring AI, Embedded Systems & IoT","Interested in Smart Energy Solutions"];
