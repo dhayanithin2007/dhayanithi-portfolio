@@ -174,3 +174,52 @@ body{
   .education-facts{grid-template-columns:1fr}
   .project-card p{min-height:0}
 }
+
+
+/* VEXORIANT startup and hackathon sections */
+.vexoriant-card{
+  display:grid;grid-template-columns:220px 1fr;gap:38px;align-items:center;
+  padding:38px;border:1px solid rgba(56,189,248,.28);border-radius:18px;
+  background:radial-gradient(circle at 12% 50%,rgba(56,189,248,.12),transparent 35%),linear-gradient(135deg,rgba(17,31,53,.96),rgba(10,20,39,.96));
+  box-shadow:0 20px 60px rgba(0,0,0,.2);
+}
+.vexoriant-emblem{
+  width:190px;height:190px;margin:auto;display:grid;place-items:center;position:relative;
+  border:1px solid rgba(56,189,248,.35);border-radius:34px;
+  background:radial-gradient(circle,rgba(56,189,248,.14),rgba(112,240,208,.04) 60%,transparent);
+  box-shadow:0 0 55px rgba(56,189,248,.12),inset 0 0 35px rgba(112,240,208,.06);
+  transform:rotate(-4deg);
+}
+.vexoriant-emblem span{
+  font-size:145px;line-height:1;font-weight:800;letter-spacing:-15px;padding-right:14px;
+  background:linear-gradient(145deg,#70f0d0 10%,#38bdf8 58%,#5667f5 95%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 8px 20px rgba(56,189,248,.24));
+}
+.vexoriant-emblem i{
+  position:absolute;width:220px;height:66px;border:5px solid transparent;
+  border-top-color:#38bdf8;border-bottom-color:#70f0d0;border-radius:50%;
+  transform:rotate(-24deg);filter:drop-shadow(0 0 8px rgba(56,189,248,.45));
+}
+.vexoriant-overline{font:9px var(--mono);letter-spacing:2px;color:var(--blue)}
+.vexoriant-copy h3{font-size:clamp(35px,5vw,58px);letter-spacing:5px;line-height:1.1;margin:8px 0;background:linear-gradient(90deg,#fff,#b8eaff 65%,#70f0d0);background-clip:text;-webkit-background-clip:text;color:transparent}
+.vexoriant-tagline{font:12px var(--mono);letter-spacing:2px;color:var(--aqua)!important;margin:8px 0 18px!important}
+.vexoriant-copy>p:not(.vexoriant-tagline){max-width:700px;color:var(--muted);font-size:13px;line-height:1.9}
+.vexoriant-pill-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.vexoriant-pill-row span{font:9px var(--mono);letter-spacing:2px;color:var(--aqua);padding:7px 12px;border:1px solid rgba(112,240,208,.25);border-radius:5px;background:rgba(112,240,208,.05)}
+.hackathon-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.hackathon-card{display:grid;grid-template-columns:42px 1fr 20px;gap:15px;align-items:start;padding:23px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(145deg,rgba(20,38,61,.92),rgba(13,27,46,.94));transition:transform .25s,border .25s}
+.hackathon-card:hover{transform:translateY(-4px);border-color:rgba(112,240,208,.45)}
+.hackathon-number{font:11px var(--mono);color:var(--aqua);padding-top:4px}
+.hackathon-card h3{font-size:15px;margin:0 0 7px}
+.hackathon-card p{font-size:11px;line-height:1.8;color:var(--muted);margin:0}
+.hackathon-arrow{color:var(--blue);font-size:17px}
+@media(max-width:620px){
+  .vexoriant-card{grid-template-columns:1fr;padding:24px;gap:25px}
+  .vexoriant-emblem{width:150px;height:150px}
+  .vexoriant-emblem span{font-size:112px}
+  .vexoriant-emblem i{width:175px;height:53px}
+  .vexoriant-copy h3{font-size:37px;letter-spacing:3px}
+  .vexoriant-tagline{font-size:9px;letter-spacing:1px}
+  .hackathon-grid{grid-template-columns:1fr}
+}
