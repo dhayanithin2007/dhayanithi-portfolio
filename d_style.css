@@ -47,3 +47,92 @@ body{background:radial-gradient(ellipse at 15% 8%,rgba(92,75,190,.13),transparen
 ::selection{background:var(--violet);color:#090d1c}
 @media(prefers-reduced-motion:no-preference){.hero-visual{perspective:900px}.core-card:hover{transform:translateY(-12px) rotateY(-5deg);transition:transform .35s}.button,.skill-panel,.project-card,.recognition-card{will-change:transform}}
 @media(prefers-reduced-motion:reduce){.accent,.orbit,.core-card,.float-chip,.project-art:before,.project-art:after{animation:none!important}}
+
+
+/* DHAYANITHI PORTFOLIO — signature navy / aqua / sky-blue design */
+:root{
+  --bg:#0f172a;
+  --panel:#111f35;
+  --panel2:#172b43;
+  --text:#eaf4ff;
+  --muted:#a3b5c9;
+  --aqua:#70f0d0;
+  --blue:#38bdf8;
+  --violet:#70f0d0;
+  --pink:#38bdf8;
+  --line:rgba(148,190,218,.18);
+}
+body{
+  background:
+    radial-gradient(ellipse at 12% 4%,rgba(56,189,248,.12),transparent 34%),
+    radial-gradient(ellipse at 88% 30%,rgba(112,240,208,.10),transparent 30%),
+    linear-gradient(180deg,#0f172a 0%,#0b1425 52%,#0f172a 100%);
+}
+.site-header{background:rgba(15,23,42,.86);border-bottom-color:rgba(112,240,208,.13)}
+.brand-mark,.footer-brand{border-color:rgba(112,240,208,.48);color:var(--aqua);box-shadow:0 0 24px rgba(112,240,208,.10)}
+.brand-mark span,.footer-brand span{color:var(--blue)}
+.main-nav a:hover,.about-links a:hover{color:var(--aqua)}
+.nav-contact{border-color:rgba(112,240,208,.4);color:var(--aqua)!important}
+.eyebrow,.section-index,.timeline-type,.recognition-label{color:var(--aqua)}
+.accent{
+  background:linear-gradient(100deg,#70f0d0 0%,#38bdf8 48%,#70f0d0 100%);
+  background-size:220% auto;background-clip:text;-webkit-background-clip:text;
+  color:transparent;animation:signatureShimmer 8s linear infinite;
+}
+@keyframes signatureShimmer{to{background-position:220% center}}
+.button-primary{background:linear-gradient(110deg,#70f0d0,#38bdf8);box-shadow:0 9px 30px rgba(56,189,248,.16)}
+.button-primary:hover{background:linear-gradient(110deg,#a6ffe9,#8bdcff)}
+.button-ghost:hover{border-color:var(--aqua);color:var(--aqua)}
+.orbit{border-color:rgba(112,240,208,.22)}
+.orbit-two{border-color:rgba(56,189,248,.27)}
+.orbit-three{border-color:rgba(112,240,208,.18)}
+.core-card{
+  border-color:rgba(112,240,208,.42);
+  background:linear-gradient(145deg,rgba(23,48,68,.97),rgba(12,25,44,.98));
+  box-shadow:0 25px 80px #0009,0 0 55px rgba(56,189,248,.12);
+}
+.core-symbol{border-color:rgba(112,240,208,.48);background:radial-gradient(circle,rgba(112,240,208,.2),rgba(56,189,248,.07) 50%,transparent 72%);box-shadow:0 0 48px rgba(56,189,248,.12)}
+.core-symbol span,.core-live,.core-tags span{color:var(--aqua)}
+.float-chip{border-color:rgba(112,240,208,.25);background:rgba(17,31,53,.94)}
+.stat-card,.skill-panel,.project-card,.recognition-card{
+  background:linear-gradient(145deg,rgba(20,38,61,.92),rgba(13,27,46,.94));
+  border-color:rgba(148,190,218,.17);
+  box-shadow:0 12px 35px rgba(0,0,0,.14);
+}
+.stat-card{position:relative;overflow:hidden}
+.stat-card:after{content:"";position:absolute;right:-25px;bottom:-38px;width:105px;height:105px;border:1px solid rgba(112,240,208,.13);border-radius:50%;box-shadow:0 0 0 13px rgba(112,240,208,.025),0 0 0 27px rgba(56,189,248,.02)}
+.stat-value{color:var(--aqua);text-shadow:0 0 22px rgba(112,240,208,.17)}
+.skill-panel:hover,.project-card:hover,.recognition-card:hover{border-color:rgba(112,240,208,.5);box-shadow:0 18px 45px rgba(8,145,178,.12)}
+.panel-icon{color:var(--aqua);background:rgba(112,240,208,.10);border:1px solid rgba(112,240,208,.13)}
+.tag-list span,.project-tags span{border-color:rgba(112,240,208,.19);color:#c2d9e8}
+.project-art{
+  background-color:#12263c;
+  background-image:linear-gradient(rgba(112,240,208,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(56,189,248,.055) 1px,transparent 1px);
+  background-size:24px 24px;
+}
+.project-art:before{border-color:rgba(112,240,208,.28);animation:artPulse 6s ease-in-out infinite}
+.project-art:after{border-color:rgba(56,189,248,.25);animation:artPulse 8s ease-in-out infinite reverse}
+.art-symbol{color:var(--aqua);text-shadow:0 0 28px rgba(112,240,208,.45)}
+.art-transformer .art-symbol{color:var(--blue)}
+.art-robot .art-symbol{color:#a7f3d0}
+.art-conveyor .art-symbol{color:#8bdcff}
+.art-web .art-symbol{color:var(--aqua)}
+.art-battery .art-symbol{color:#b7e7ff}
+.timeline{border-color:rgba(112,240,208,.32)}
+.timeline-marker{background:var(--aqua);box-shadow:0 0 16px rgba(112,240,208,.55)}
+.highlight-card{background:linear-gradient(145deg,rgba(20,65,67,.62),rgba(16,31,52,.92));border-color:rgba(112,240,208,.32)}
+.recognition-icon,.cert-row>span{color:var(--aqua)}
+.contact-section{
+  background:radial-gradient(ellipse at 75% 50%,rgba(56,189,248,.15),transparent 48%),
+  radial-gradient(ellipse at 15% 80%,rgba(112,240,208,.10),transparent 40%),rgba(13,26,42,.72);
+}
+.back-top{color:var(--aqua)}
+::selection{background:var(--aqua);color:#07151b}
+@media(prefers-reduced-motion:no-preference){
+  .hero-visual{perspective:900px}
+  .core-card:hover{transform:translateY(-12px) rotateY(-5deg);transition:transform .35s}
+  .button,.skill-panel,.project-card,.recognition-card{will-change:transform}
+}
+@media(prefers-reduced-motion:reduce){
+  .accent,.orbit,.core-card,.float-chip,.project-art:before,.project-art:after{animation:none!important}
+}
