@@ -319,3 +319,9 @@ body{
 .footer-github{font:9px var(--mono);letter-spacing:1px;color:var(--aqua)}
 @media(max-width:760px){.github-dashboard{grid-template-columns:1fr}.github-profile-card{padding:20px}.github-stats{min-height:110px}.github-repo-list{grid-template-columns:1fr}.github-repo-panel{grid-column:auto}.repo-panel-heading{align-items:flex-start;flex-direction:column}}
 @media(prefers-reduced-motion:reduce){.filter-chip,.repo-card{transition:none}}
+
+
+/* Make the contact email clearly visible and easy to tap */
+.contact-email{display:inline-flex;align-items:center;margin-top:22px;padding:11px 16px;border:1px solid rgba(112,240,208,.42);border-radius:8px;background:rgba(112,240,208,.08);color:var(--aqua);font:600 13px var(--mono);letter-spacing:.2px;overflow-wrap:anywhere;transition:background .2s,border-color .2s,transform .2s}
+.contact-email:hover{background:rgba(112,240,208,.15);border-color:var(--aqua);transform:translateY(-2px)}
+@media(max-width:480px){.contact-email{font-size:11px;max-width:100%}}
