@@ -325,3 +325,29 @@ body{
 .contact-email{display:inline-flex;align-items:center;margin-top:22px;padding:11px 16px;border:1px solid rgba(112,240,208,.42);border-radius:8px;background:rgba(112,240,208,.08);color:var(--aqua);font:600 13px var(--mono);letter-spacing:.2px;overflow-wrap:anywhere;transition:background .2s,border-color .2s,transform .2s}
 .contact-email:hover{background:rgba(112,240,208,.15);border-color:var(--aqua);transform:translateY(-2px)}
 @media(max-width:480px){.contact-email{font-size:11px;max-width:100%}}
+
+
+/* VEXORIANT company project showcase */
+.company-projects{margin-top:42px}
+.company-projects>.products-heading{margin-bottom:20px}
+.company-projects>.products-heading p{max-width:620px;margin:9px 0 0;color:var(--muted);font-size:12px;line-height:1.8}
+.company-project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.company-project-card{overflow:hidden;border:1px solid rgba(112,240,208,.2);border-radius:16px;background:linear-gradient(145deg,rgba(20,38,61,.94),rgba(11,25,43,.97));box-shadow:0 15px 40px rgba(0,0,0,.16);transition:transform .25s,border-color .25s,box-shadow .25s}
+.company-project-card:hover{transform:translateY(-5px);border-color:rgba(112,240,208,.55);box-shadow:0 20px 48px rgba(8,145,178,.13)}
+.company-project-art{position:relative;min-height:165px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;overflow:hidden;background-color:#12263c;background-image:linear-gradient(rgba(112,240,208,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(56,189,248,.06) 1px,transparent 1px);background-size:24px 24px}
+.company-project-art:before,.company-project-art:after{content:"";position:absolute;width:145px;height:145px;border:1px solid rgba(112,240,208,.25);border-radius:50%;box-shadow:0 0 0 15px rgba(112,240,208,.025),0 0 0 31px rgba(56,189,248,.02)}
+.company-project-art:after{width:195px;height:195px;border-color:rgba(56,189,248,.2)}
+.company-project-art>span{z-index:1;color:var(--aqua);font-size:55px;line-height:1;text-shadow:0 0 30px rgba(112,240,208,.4)}
+.company-project-art>small{z-index:1;font:9px var(--mono);letter-spacing:1.8px;color:#b9dce9}
+.industrial-art>span{color:var(--blue)}
+.company-project-body{padding:21px}
+.company-project-meta{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font:9px var(--mono);letter-spacing:1px;color:var(--aqua)}
+.company-project-status{padding:5px 8px;border:1px solid rgba(112,240,208,.25);border-radius:20px;color:#b9dce9;font-size:8px}
+.company-project-body h4{margin:13px 0 9px;color:var(--text);font-size:21px;letter-spacing:-.5px}
+.company-project-body p{min-height:108px;margin:0;color:var(--muted);font-size:11px;line-height:1.8}
+.company-project-body .product-tags{margin:15px 0}
+.company-project-links{display:flex;gap:18px;flex-wrap:wrap;padding-top:14px;border-top:1px solid var(--line)}
+.company-project-links a{color:var(--aqua);font:10px var(--mono);transition:color .2s}
+.company-project-links a:hover{color:var(--blue)}
+@media(max-width:760px){.company-project-grid{grid-template-columns:1fr}.company-project-body p{min-height:0}}
+@media(prefers-reduced-motion:reduce){.company-project-card,.company-project-links a{transition:none}}
