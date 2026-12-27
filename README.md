@@ -6,7 +6,7 @@ A responsive personal portfolio showcasing my journey as an Electrical and Elect
 
 GitHub Pages: https://dhayanithin2007.github.io/dhayanithi-portfolio/
 
-## Files
+## VEXORIANT Company Presence\n\nA dedicated VEXORIANT landing page is included at `vexoriant/index.html`. After GitHub Pages publishes the latest commit, it will be available at:\n\nhttps://dhayanithin2007.github.io/dhayanithi-portfolio/vexoriant/\n\n## Files
 
 - `index.html` — portfolio structure and content
 - `d_style.css` — responsive styling and visual effects
