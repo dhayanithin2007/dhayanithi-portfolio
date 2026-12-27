@@ -65,4 +65,5 @@ contactForm.addEventListener('submit',async event=>{event.preventDefault();const
 const newsletterForm=document.getElementById('newsletterForm');
 newsletterForm.addEventListener('submit',async event=>{event.preventDefault();const button=newsletterForm.querySelector('button'),status=document.getElementById('newsletterStatus');button.disabled=true;button.textContent='Joining…';status.textContent='';const email=new FormData(newsletterForm).get('email');try{const result=await sendToVexoriantAPI({action:'newsletter',email,consent:true});status.textContent=result.message;newsletterForm.reset()}catch(error){status.textContent=error.message}finally{button.disabled=false;button.textContent='Subscribe'}});
 </script>
+<script src="/chatbot.js" defer></script>
 </body></html>
