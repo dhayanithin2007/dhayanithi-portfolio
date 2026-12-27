@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://vexoriant-company.vercel.app/sitemap.xml
+Sitemap: https://vexoriant.vercel.app/sitemap.xml
