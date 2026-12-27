@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://dhayanithin2007.github.io/dhayanithi-portfolio/sitemap.xml
+Sitemap: https://vexoriant-company.vercel.app/sitemap.xml
