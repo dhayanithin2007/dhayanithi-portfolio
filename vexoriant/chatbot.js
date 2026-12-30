@@ -6,7 +6,7 @@
 
   const style = document.createElement("style");
   style.textContent = `
-    #vx-chat-launch{position:fixed;right:24px;bottom:24px;z-index:9998;width:48px;height:48px;display:grid;place-items:center;border:1px solid #9af7ff;border-radius:50%;padding:0;background:linear-gradient(135deg,#12d9ed,#087cff 58%,#8175ff);color:#04101b;font:900 21px Manrope,system-ui,sans-serif;box-shadow:0 0 0 3px #087cff18,0 7px 22px #087cff66;cursor:pointer;transition:transform .2s,box-shadow .2s}#vx-chat-launch:hover{transform:translateY(-2px) scale(1.04);box-shadow:0 0 0 5px #087cff22,0 10px 28px #087cff88}
+    #vx-chat-launch{position:fixed!important;right:24px!important;bottom:24px!important;z-index:9998!important;width:48px!important;height:48px!important;min-width:48px!important;max-width:48px!important;min-height:48px!important;max-height:48px!important;aspect-ratio:1/1!important;box-sizing:border-box!important;display:grid!important;place-items:center!important;flex:0 0 48px!important;overflow:hidden!important;border:1px solid #9af7ff!important;border-radius:50%!important;padding:0!important;background:linear-gradient(135deg,#12d9ed,#087cff 58%,#8175ff)!important;color:#04101b!important;font:900 21px Manrope,system-ui,sans-serif!important;line-height:1!important;box-shadow:0 0 0 3px #087cff18,0 7px 22px #087cff66!important;cursor:pointer!important;transition:transform .2s,box-shadow .2s}#vx-chat-launch:hover{transform:translateY(-2px) scale(1.04);box-shadow:0 0 0 5px #087cff22,0 10px 28px #087cff88}#vx-chat-launch svg{display:block!important;width:24px!important;height:24px!important;max-width:24px!important;max-height:24px!important;flex:none!important}
     #vx-chat-panel{position:fixed;right:24px;bottom:88px;width:min(390px,calc(100vw - 28px));height:min(590px,calc(100dvh - 120px));z-index:9999;display:none;flex-direction:column;overflow:hidden;border:1px solid #24516c;border-radius:18px;background:#06101f;color:#eef7ff;box-shadow:0 24px 80px #000b;font-family:Manrope,system-ui,sans-serif}
     #vx-chat-panel.vx-open{display:flex}#vx-chat-head{padding:17px 18px;background:linear-gradient(120deg,#0b263b,#111b39);border-bottom:1px solid #1e3c56;display:flex;align-items:center;justify-content:space-between}
     #vx-chat-head strong{font-size:14px;letter-spacing:.08em}#vx-chat-head small{display:block;color:#93acc5;font-size:10px;margin-top:4px}#vx-chat-close{background:#10243a;border:1px solid #2a4b68;color:#dff8ff;border-radius:8px;padding:7px 10px;cursor:pointer}
@@ -28,7 +28,7 @@
   const launch = document.createElement("button");
   launch.id = "vx-chat-launch";
   launch.type = "button";
-  launch.textContent = "✦";
+  launch.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 5.5h15a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-8l-5.5 3v-3H4.5a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 10h8M8 13.5h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
   launch.setAttribute("aria-label", "Open VEXORIANT AI assistant");
   launch.setAttribute("aria-expanded", "false");
 
