@@ -354,3 +354,15 @@ body{
 
 .founder-photo{position:relative;z-index:2;width:min(330px,72%);aspect-ratio:1;object-fit:cover;object-position:center 34%;border-radius:50%;border:2px solid rgba(112,240,208,.75);box-shadow:0 0 0 10px rgba(56,189,248,.07),0 25px 80px #0009,0 0 65px rgba(56,189,248,.22)}
 @media(max-width:620px){.founder-photo{width:min(275px,78%);}}
+
+
+/* Hybrid navigation: click between sections; retain natural scrolling within each section. */
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+.page-navigation-enabled main>section:not([hidden]){animation:pageEnter .32s ease both}
+.page-navigation-enabled main>section[hidden]{display:none!important}
+.page-navigation-enabled .main-nav a[aria-current="page"],
+.page-navigation-enabled .navlinks a[aria-current="page"]{color:var(--aqua, var(--cyan));}
+.page-navigation-enabled .main-nav a[aria-current="page"]::after,
+.page-navigation-enabled .navlinks a[aria-current="page"]::after{content:"";display:block;height:2px;margin-top:5px;background:linear-gradient(90deg,var(--aqua, var(--cyan)),var(--blue));border-radius:2px}
+@keyframes pageEnter{from{opacity:.72;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.page-navigation-enabled main>section:not([hidden]){animation:none}}
