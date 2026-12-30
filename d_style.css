@@ -366,3 +366,18 @@ html{scroll-behavior:smooth;scroll-padding-top:92px}
 .page-navigation-enabled .navlinks a[aria-current="page"]::after{content:"";display:block;height:2px;margin-top:5px;background:linear-gradient(90deg,var(--aqua, var(--cyan)),var(--blue));border-radius:2px}
 @keyframes pageEnter{from{opacity:.72;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.page-navigation-enabled main>section:not([hidden]){animation:none}}
+
+
+/* Contact enquiry form */
+.portfolio-contact-form{margin:28px 0 22px;max-width:760px}
+.portfolio-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.portfolio-contact-form label{display:grid;gap:7px;color:var(--text,#eef4ff);font-size:12px;font-weight:600}
+.portfolio-contact-form input,.portfolio-contact-form textarea{width:100%;padding:13px 14px;border:1px solid var(--line,#34445d);border-radius:9px;background:rgba(10,18,34,.78);color:inherit;font:inherit;font-size:14px}
+.portfolio-contact-form input:focus,.portfolio-contact-form textarea:focus{outline:2px solid var(--accent,#55c7ff);outline-offset:2px}
+.portfolio-contact-form textarea{min-height:135px;resize:vertical}
+.portfolio-form-full{grid-column:1/-1}
+.portfolio-honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important}
+.portfolio-contact-form button{margin-top:16px;border:0;cursor:pointer}
+.portfolio-contact-form button:disabled{opacity:.65;cursor:wait}
+.portfolio-form-status{min-height:22px;font-size:13px;margin:10px 0;color:var(--accent,#55c7ff)}
+@media(max-width:600px){.portfolio-form-grid{grid-template-columns:1fr}.portfolio-form-full{grid-column:auto}}
