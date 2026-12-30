@@ -78,7 +78,9 @@
       item.setAttribute("aria-pressed", String(active));
     });
     projectCards.forEach(card => {
-      card.classList.toggle("is-filtered-out", filter !== "all" && card.dataset.projectStatus !== filter);
+      const filteredOut = filter !== "all" && card.dataset.projectStatus !== filter;
+      card.hidden = filteredOut;
+      card.classList.toggle("is-filtered-out", filteredOut);
     });
   }));
 
