@@ -6,7 +6,7 @@
 
   const style = document.createElement("style");
   style.textContent = `
-    #vx-chat-launch{position:fixed;right:24px;bottom:24px;z-index:9998;border:0;border-radius:999px;padding:15px 20px;background:linear-gradient(115deg,#12d9ed,#087cff 58%,#8175ff);color:#04101b;font:800 13px Manrope,system-ui,sans-serif;letter-spacing:.02em;box-shadow:0 10px 35px #087cff55;cursor:pointer}
+    #vx-chat-launch{position:fixed;right:24px;bottom:24px;z-index:9998;width:62px;height:62px;display:grid;place-items:center;border:1px solid #9af7ff;border-radius:50%;padding:0;background:linear-gradient(135deg,#12d9ed,#087cff 58%,#8175ff);color:#04101b;font:900 27px Manrope,system-ui,sans-serif;box-shadow:0 0 0 5px #087cff18,0 10px 35px #087cff77;cursor:pointer;transition:transform .2s,box-shadow .2s}#vx-chat-launch:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 0 0 7px #087cff22,0 14px 42px #087cff99}
     #vx-chat-panel{position:fixed;right:24px;bottom:88px;width:min(390px,calc(100vw - 28px));height:min(590px,calc(100dvh - 120px));z-index:9999;display:none;flex-direction:column;overflow:hidden;border:1px solid #24516c;border-radius:18px;background:#06101f;color:#eef7ff;box-shadow:0 24px 80px #000b;font-family:Manrope,system-ui,sans-serif}
     #vx-chat-panel.vx-open{display:flex}#vx-chat-head{padding:17px 18px;background:linear-gradient(120deg,#0b263b,#111b39);border-bottom:1px solid #1e3c56;display:flex;align-items:center;justify-content:space-between}
     #vx-chat-head strong{font-size:14px;letter-spacing:.08em}#vx-chat-head small{display:block;color:#93acc5;font-size:10px;margin-top:4px}#vx-chat-close{background:#10243a;border:1px solid #2a4b68;color:#dff8ff;border-radius:8px;padding:7px 10px;cursor:pointer}
@@ -28,14 +28,14 @@
   const launch = document.createElement("button");
   launch.id = "vx-chat-launch";
   launch.type = "button";
-  launch.textContent = "✦ Chat with VEXORIANT AI";
+  launch.textContent = "✦";
   launch.setAttribute("aria-label", "Open VEXORIANT AI assistant");
   launch.setAttribute("aria-expanded", "false");
 
   const panel = document.createElement("section");
   panel.id = "vx-chat-panel";
   panel.setAttribute("aria-label", "VEXORIANT AI chat");
-  panel.innerHTML = '<div id="vx-chat-head"><div><strong>VEXORIANT AI</strong><small>Company knowledge assistant</small></div><button id="vx-chat-close" type="button" aria-label="Close chat">✕</button></div><div id="vx-chat-messages" role="log" aria-live="polite" aria-relevant="additions"></div><div class="vx-quick"><button type="button">What is VEXORIANT?</button><button type="button">Tell me about your products</button><button type="button">How can I contact you?</button></div><form id="vx-chat-form"><input id="vx-chat-input" maxlength="1000" autocomplete="off" placeholder="Ask about VEXORIANT..." aria-label="Your message" required><button id="vx-chat-send" type="submit">Send</button></form><div id="vx-chat-note">Please do not share passwords, verification codes or sensitive information.</div>';
+  panel.innerHTML = '<div id="vx-chat-head"><div><strong>VEXORIANT AI</strong><small>AI assistant · Ask anything</small></div><div style="display:flex;gap:7px"><button id="vx-chat-new" type="button" aria-label="New chat" title="New chat" style="background:#10243a;border:1px solid #2a4b68;color:#dff8ff;border-radius:8px;padding:7px 10px;cursor:pointer">＋</button><button id="vx-chat-close" type="button" aria-label="Close chat">✕</button></div></div><div id="vx-chat-messages" role="log" aria-live="polite" aria-relevant="additions"></div><div class="vx-quick"><button type="button">What is VEXORIANT?</button><button type="button">Tell me about your products</button><button type="button">How can I contact you?</button></div><form id="vx-chat-form"><input id="vx-chat-input" maxlength="1000" autocomplete="off" placeholder="Ask anything…" aria-label="Your message" required><button id="vx-chat-send" type="submit">Send</button></form><div id="vx-chat-note">Please do not share passwords, verification codes or sensitive information.</div>';
 
   document.body.append(launch, panel);
 
@@ -44,6 +44,7 @@
   const send = panel.querySelector("#vx-chat-send");
   const form = panel.querySelector("#vx-chat-form");
   const history = [];
+  panel.querySelector("#vx-chat-new").addEventListener("click", () => { history.length = 0; messages.replaceChildren(); addMessage("New chat started. Ask me anything!", "assistant"); input.focus(); });
 
   const addMessage = (text, role) => {
     const element = document.createElement("div");
