@@ -351,3 +351,6 @@ body{
 .company-project-links a:hover{color:var(--blue)}
 @media(max-width:760px){.company-project-grid{grid-template-columns:1fr}.company-project-body p{min-height:0}}
 @media(prefers-reduced-motion:reduce){.company-project-card,.company-project-links a{transition:none}}
+
+.founder-photo{position:relative;z-index:2;width:min(330px,72%);aspect-ratio:1;object-fit:cover;object-position:center 34%;border-radius:50%;border:2px solid rgba(112,240,208,.75);box-shadow:0 0 0 10px rgba(56,189,248,.07),0 25px 80px #0009,0 0 65px rgba(56,189,248,.22)}
+@media(max-width:620px){.founder-photo{width:min(275px,78%);}}
