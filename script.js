@@ -138,3 +138,30 @@
   }
 
 })();
+/* Hybrid page navigation: each main section opens as a page, while its content remains scrollable. */
+(() => {
+  const main = document.querySelector("main");
+  if (!main) return;
+  const pages = Array.from(main.querySelectorAll(":scope > section[id]"));
+  if (pages.length < 2) return;
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.body.classList.add("page-navigation-enabled");
+  const showPage = (id, shouldScroll = true) => {
+    const active = pages.find(page => page.id === id) || pages[0];
+    pages.forEach(page => {
+      const isActive = page === active;
+      page.hidden = !isActive;
+      page.setAttribute("aria-hidden", String(!isActive));
+    });
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      const current = link.getAttribute("href") === "#" + active.id;
+      if (current) link.setAttribute("aria-current", "page");
+      else link.removeAttribute("aria-current");
+    });
+    if (shouldScroll) window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
+  };
+  const syncPage = () => showPage(decodeURIComponent(location.hash.slice(1)), true);
+  showPage(decodeURIComponent(location.hash.slice(1)) || "home", false);
+  window.addEventListener("hashchange", syncPage);
+  window.addEventListener("popstate", syncPage);
+})();
