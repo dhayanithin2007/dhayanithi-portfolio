@@ -66,4 +66,20 @@ const newsletterForm=document.getElementById('newsletterForm');
 newsletterForm.addEventListener('submit',async event=>{event.preventDefault();const button=newsletterForm.querySelector('button'),status=document.getElementById('newsletterStatus');button.disabled=true;button.textContent='Joining…';status.textContent='';const email=new FormData(newsletterForm).get('email');try{const result=await sendToVexoriantAPI({action:'newsletter',email,consent:true});status.textContent=result.message;newsletterForm.reset()}catch(error){status.textContent=error.message}finally{button.disabled=false;button.textContent='Subscribe'}});
 </script>
 <script src="/chatbot.js" defer></script>
+<script>
+/* Reliability fallback: retry the chat bundle after page load if the deferred script did not mount. */
+window.addEventListener('load',function(){
+  window.setTimeout(function(){
+    if(document.getElementById('vx-chat-launch')) return;
+    var retry=document.createElement('script');
+    retry.src='/chatbot.js?v=2';
+    retry.async=true;
+    retry.onload=function(){
+      if(!document.getElementById('vx-chat-launch')) console.error('VEXORIANT AI: chatbot bundle loaded but launcher did not mount.');
+    };
+    retry.onerror=function(){console.error('VEXORIANT AI: chatbot bundle could not be loaded.');};
+    document.body.appendChild(retry);
+  },1200);
+});
+</script>
 </body></html>
