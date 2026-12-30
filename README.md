@@ -2,24 +2,22 @@
 
 A responsive personal portfolio showcasing my journey as an Electrical and Electronics Engineering student, web developer, and technology enthusiast.
 
-## Website
+## Websites
 
-GitHub Pages: https://dhayanithin2007.github.io/dhayanithi-portfolio/
+- Personal portfolio: https://dhayanithi-portfolio-topaz.vercel.app
+- VEXORIANT: https://vexoriant.vercel.app
 
-## VEXORIANT Company Presence\n\nA dedicated VEXORIANT landing page is included at `vexoriant/index.html`. After GitHub Pages publishes the latest commit, it will be available at:\n\nhttps://dhayanithin2007.github.io/dhayanithi-portfolio/vexoriant/\n\n## Files
+## Files
 
-- `index.html` — portfolio structure and content
+- `index.html` — personal portfolio structure and content
 - `d_style.css` — responsive styling and visual effects
-- `script.js` — interactive effects
+- `script.js` — interactive effects and project filters
+- `vexoriant/index.html` — VEXORIANT company landing page
 - `favicon.svg` — site icon
 
 ## Run locally
 
-Open `index.html` in a browser.
-
-## Deployment
-
-Enable GitHub Pages in **Settings → Pages** and select **Deploy from a branch → main → /(root)**.
+Open `index.html` in a browser. The VEXORIANT landing page is in the `vexoriant/` folder.
 
 ## Contact
 
