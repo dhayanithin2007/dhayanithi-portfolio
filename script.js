@@ -174,3 +174,38 @@
   window.addEventListener("hashchange", syncPage);
   window.addEventListener("popstate", syncPage);
 })();
+
+
+/* Submit portfolio enquiries to the shared VEXORIANT secure contact API. */
+(() => {
+  const form = document.getElementById("portfolioContactForm");
+  if (!form) return;
+  const status = document.getElementById("portfolioContactStatus");
+  const button = form.querySelector('button[type="submit"]');
+  const API_URL = "https://qorgtmvilvvvrlukzlhl.supabase.co/functions/v1/vexoriant-api";
+  const PUBLIC_API_KEY = "sb_publishable_hdSSiXZ-dsw5Qd22SYi62Q_GYkbBZ9X";
+  form.addEventListener("submit", async event => {
+    event.preventDefault();
+    if (!form.reportValidity()) return;
+    button.disabled = true;
+    button.textContent = "Sending…";
+    status.textContent = "";
+    const values = Object.fromEntries(new FormData(form).entries());
+    try {
+      const response = await fetch(API_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "apikey": PUBLIC_API_KEY },
+        body: JSON.stringify({ ...values, action: "contact", source: "portfolio" })
+      });
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok || !result.ok) throw new Error(result.error || "Message could not be sent. Please try again.");
+      status.textContent = "Thank you. Your message has been received.";
+      form.reset();
+    } catch (error) {
+      status.textContent = error.message || "Something went wrong. Please email me directly.";
+    } finally {
+      button.disabled = false;
+      button.textContent = "Send message ↗";
+    }
+  });
+})();
