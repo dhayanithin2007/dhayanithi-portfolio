@@ -116,6 +116,15 @@ window.addEventListener('load',function(){
     if (shouldScroll) window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
   };
   const syncPage = () => showPage(decodeURIComponent(location.hash.slice(1)), true);
+  document.addEventListener("click", event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (!link) return;
+    const id = link.getAttribute("href").slice(1);
+    if (!pages.some(page => page.id === id)) return;
+    event.preventDefault();
+    if (location.hash !== "#" + id) history.pushState(null, "", "#" + id);
+    showPage(id, true);
+  });
   showPage(decodeURIComponent(location.hash.slice(1)) || "home", false);
   window.addEventListener("hashchange", syncPage);
   window.addEventListener("popstate", syncPage);
